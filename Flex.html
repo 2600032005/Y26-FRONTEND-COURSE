@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC Engineering College</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 8px;
+      font-family: Arial, sans-serif;
+      color: #222;
+    }
+
+    .page {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      grid-template-rows: auto 1fr auto;
+      gap: 4px;
+      min-height: 260px;
+    }
+
+    .navigation {
+      grid-column: 1 / -1;
+      padding: 5px;
+      border-radius: 7px;
+      background: #dbe8ff;
+      text-align: center;
+    }
+
+    .navigation a {
+      color: #222;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .section-label {
+      display: block;
+      margin-top: 5px;
+      color: #555;
+      font-size: 12px;
+    }
+
+    .departments,
+    .college-info {
+      padding: 12px 8px;
+      border-radius: 7px;
+    }
+
+    .departments {
+      background: #ffe5c2;
+    }
+
+    .college-info {
+      background: #d9f2dc;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 16px;
+    }
+
+    .departments p,
+    .college-info p {
+      margin: 0 0 10px;
+      color: #526b53;
+      font-size: 13px;
+    }
+
+    .footer {
+      grid-column: 1 / -1;
+      padding: 7px;
+      border-radius: 7px;
+      background: #e9def8;
+      text-align: center;
+    }
+
+    .footer strong {
+      font-size: 16px;
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        grid-template-columns: 1fr;
+      }
+
+      .navigation,
+      .footer {
+        grid-column: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <nav class="navigation">
+      <a href="#">HOME</a> |
+      <a href="#">ABOUT</a> |
+      <a href="#">COURSES</a> |
+      <a href="#">ADMISSIONS</a> |
+      <a href="#">CONTACT</a>
+      <span class="section-label">Navigation – 10%</span>
+    </nav>
+
+    <aside class="departments">
+      <h2>Departments</h2>
+      <p>CSE</p>
+      <p>ECE</p>
+      <p>EEE</p>
+      <p>Mechanical</p>
+      <p>Left – 25%</p>
+    </aside>
+
+    <section class="college-info">
+      <h2>College Information</h2>
+      <p>Welcome to ABC Engineering College</p>
+      <p>Latest announcements</p>
+      <p>Upcoming events and activities</p>
+      <p>Right – 75%</p>
+    </section>
+
+    <footer class="footer">
+      <strong>© 2026 ABC Engineering College</strong>
+      <span class="section-label">Footer – 10%</span>
+    </footer>
+  </main>
+</body>
+</html>
